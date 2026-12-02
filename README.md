@@ -7,7 +7,7 @@ Projeto automatizado que consolida em **1 unico XML** para o Gerenciador de Come
 
 ## Como funciona na pratica
 
-* Todo dia as **03:00 BRT (06:00 UTC)** o GitHub Actions roda `gerar_feed.py`.
+* Todo dia as **06:20 BRT (09:20 UTC)** o GitHub Actions roda `gerar_feed.py` (pegando a grade atualizada antes das 07:00).
 * Ele so baixa e gera o `.jpg` de produtos novos ou com foto alterada na Tray (ou se voce alterar a moldura).
 * Publica tudo em `docs/feed_complementar.xml` e `docs/imgs/{id}.jpg` via **GitHub Pages**.
 
@@ -28,7 +28,7 @@ Projeto automatizado que consolida em **1 unico XML** para o Gerenciador de Come
 3. Clique em **Adicionar feed complementar** -> **Usar uma URL**.
 4. Cole a URL gerada pelo GitHub Pages:
    `https://SEU-USUARIO.github.io/SEU-REPO/feed_complementar.xml`
-5. Agende a atualizacao diaria (ex.: **04:00 BRT**, 1h apos o robo do GitHub).
+5. Agende a atualizacao diaria na Meta para **07:00 BRT** (sincronizado logo apos o robo das 06:20 BRT e no mesmo horario recomendado para o Merchant Center).
 
 ## Como trocar o enquadramento ou a moldura depois
 

@@ -2,8 +2,8 @@ name: Atualizar Feed Complementar Meta
 
 on:
   schedule:
-    # Roda todo dia as 06:00 UTC (03:00 BRT)
-    - cron: "0 6 * * *"
+    # Roda todo dia as 09:20 UTC (06:20 BRT), antes da busca das 07:00 BRT na Meta
+    - cron: "20 9 * * *"
   workflow_dispatch:
     inputs:
       fit_size:
