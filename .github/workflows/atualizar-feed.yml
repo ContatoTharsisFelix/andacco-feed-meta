@@ -1,0 +1,56 @@
+name: Atualizar Feed Complementar Meta
+
+on:
+  schedule:
+    # Roda todo dia as 06:00 UTC (03:00 BRT)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      fit_size:
+        description: "Opcional: sobrescrever tamanho (1080 = Modo 1 | 978 = Modo 3)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed-update
+  cancel-in-progress: false
+
+jobs:
+  build-feed:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Gerar imagens e feed complementar
+        env:
+          TRAY_XML_URL: ${{ secrets.TRAY_XML_URL }}
+          GRADE_XML_URL: ${{ secrets.GRADE_XML_URL }}
+          BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          FIT_SIZE: ${{ github.event.inputs.fit_size }}
+        run: python gerar_feed.py
+
+      - name: Commit e push se houver alteracoes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          if git diff --staged --quiet; then
+            echo "Nenhuma alteracao no feed hoje."
+          else
+            git commit -m "chore: atualiza feed complementar Meta ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
