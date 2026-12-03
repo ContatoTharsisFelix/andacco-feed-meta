@@ -14,8 +14,9 @@ Projeto automatizado que consolida em **1 unico XML** para o Gerenciador de Come
 ## Configuracao no GitHub
 
 1. **Secrets** (`Settings > Secrets and variables > Actions`):
-   * `TRAY_XML_URL`: URL completa do XML da Tray.
+   * `TRAY_XML_URL`: URL completa do XML da Tray para Meta (pai).
    * `GRADE_XML_URL`: URL completa do XML de grade.
+   * `MERCHANT_XML_URL`: URL completa do XML da Tray para Google Merchant Center (por variante).
 2. **GitHub Pages** (`Settings > Pages`):
    * Source: `Deploy from a branch`
    * Branch: `main` / pasta `/docs`
@@ -29,6 +30,13 @@ Projeto automatizado que consolida em **1 unico XML** para o Gerenciador de Come
 4. Cole a URL gerada pelo GitHub Pages:
    `https://SEU-USUARIO.github.io/SEU-REPO/feed_complementar.xml`
 5. Agende a atualizacao diaria na Meta para **07:00 BRT** (sincronizado logo apos o robo das 06:20 BRT e no mesmo horario recomendado para o Merchant Center).
+
+## Configuracao no Google Merchant Center (Fonte Suplementar)
+
+1. Em **Configuracoes > Complementos**, ative **Gerenciamento avancado de fontes de dados**.
+2. Em **Configuracoes > Fontes de dados > Fontes complementares**, adicione via URL:
+   `https://SEU-USUARIO.github.io/SEU-REPO/feed_merchant_grade.xml`
+3. Vincule a fonte principal do Merchant (Tray por variante) e agende a busca diaria para **07:00 BRT**.
 
 ## Como trocar o enquadramento ou a moldura depois
 

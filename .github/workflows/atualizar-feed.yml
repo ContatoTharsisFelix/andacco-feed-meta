@@ -39,6 +39,7 @@ jobs:
         env:
           TRAY_XML_URL: ${{ secrets.TRAY_XML_URL }}
           GRADE_XML_URL: ${{ secrets.GRADE_XML_URL }}
+          MERCHANT_XML_URL: ${{ secrets.MERCHANT_XML_URL }}
           BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
           FIT_SIZE: ${{ github.event.inputs.fit_size }}
         run: python gerar_feed.py

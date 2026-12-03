@@ -28,6 +28,7 @@ DOCS_DIR = ROOT_DIR / "docs"
 IMGS_DIR = DOCS_DIR / "imgs"
 MANIFEST_PATH = DOCS_DIR / "manifest.json"
 FEED_OUT_PATH = DOCS_DIR / "feed_complementar.xml"
+MERCHANT_FEED_OUT_PATH = DOCS_DIR / "feed_merchant_grade.xml"
 INDEX_OUT_PATH = DOCS_DIR / "index.html"
 MOLDURA_LOCAL_PATH = ASSETS_DIR / "MolduraBaseAndacco.png"
 
@@ -108,6 +109,21 @@ def parse_grade_xml(xml_bytes: bytes) -> dict[str, str]:
     return grades
 
 
+def parse_merchant_variants(xml_bytes: bytes) -> list[dict[str, str]]:
+    """Extrai variantes (<g:id> e <g:item_group_id>) do XML principal do Merchant."""
+    root = ET.fromstring(xml_bytes)
+    variants: list[dict[str, str]] = []
+    seen_ids: set[str] = set()
+    for item in root.findall("./channel/item"):
+        vid = (item.findtext("g:id", default="", namespaces=NS) or "").strip()
+        gid = (item.findtext("g:item_group_id", default="", namespaces=NS) or "").strip()
+        if not vid or vid in seen_ids:
+            continue
+        seen_ids.add(vid)
+        variants.append({"id": vid, "parent_id": gid or vid.split("-")[0]})
+    return variants
+
+
 def detect_corner_color(img: Image.Image) -> tuple[int, int, int, int]:
     rgb = img.convert("RGB")
     w, h = rgb.size
@@ -158,37 +174,54 @@ def load_manifest() -> dict[str, dict[str, str]]:
 def build_feed_xml(
     records: list[dict[str, str]],
     updated_iso: str,
+    title: str = "Andacco - Feed Complementar (Moldura + Grade)",
 ) -> str:
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">',
         "  <channel>",
-        "    <title>Andacco - Feed Complementar (Moldura + Grade)</title>",
+        f"    <title>{escape(title)}</title>",
         f"    <description>Atualizado em {escape(updated_iso)}</description>",
     ]
     for rec in records:
         pid = escape(rec["id"])
-        img = escape(rec["image_link"])
+        img = rec.get("image_link", "")
         label = rec.get("custom_label_1", "")
+        tags = [f"<g:id>{pid}</g:id>"]
         if label:
-            lines.append(
-                f"    <item><g:id>{pid}</g:id><g:custom_label_1>{escape(label)}</g:custom_label_1><g:image_link>{img}</g:image_link></item>"
-            )
-        else:
-            lines.append(
-                f"    <item><g:id>{pid}</g:id><g:image_link>{img}</g:image_link></item>"
-            )
+            tags.append(f"<g:custom_label_1>{escape(label)}</g:custom_label_1>")
+        if img:
+            tags.append(f"<g:image_link>{escape(img)}</g:image_link>")
+        lines.append(f"    <item>{''.join(tags)}</item>")
     lines.extend(["  </channel>", "</rss>", ""])
     return "\n".join(lines)
 
 
-def build_index_html(total: int, matched: int, generated: int, updated_iso: str) -> str:
+def build_index_html(
+    total: int,
+    matched: int,
+    generated: int,
+    merchant_total: int,
+    merchant_matched: int,
+    updated_iso: str,
+) -> str:
+    merchant_block = ""
+    if merchant_total > 0:
+        merchant_block = f"""
+    <hr style="margin: 20px 0; border: 0; border-top: 1px solid #e5e7eb;" />
+    <h2>Google Merchant Center (Variantes)</h2>
+    <ul>
+      <li>Variantes no catalogo Merchant: <strong>{merchant_total}</strong></li>
+      <li>Variantes com grade vinculada (<code>custom_label_1</code>): <strong>{merchant_matched}</strong></li>
+    </ul>
+    <a class="btn" href="./feed_merchant_grade.xml">Abrir feed_merchant_grade.xml</a>"""
+
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Andacco - Feed Complementar Meta</title>
+  <title>Andacco - Feeds Complementares</title>
   <style>
     body {{ font-family: system-ui, -apple-system, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; color: #1f2937; }}
     .card {{ border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; background: #f9fafb; }}
@@ -198,14 +231,15 @@ def build_index_html(total: int, matched: int, generated: int, updated_iso: str)
 </head>
 <body>
   <div class="card">
-    <h1>Feed Complementar Meta - Andacco</h1>
+    <h1>Feeds Complementares - Andacco</h1>
     <p>Ultima atualizacao: <strong>{escape(updated_iso)}</strong></p>
+    <h2>Meta (Catalogo Pai + Moldura)</h2>
     <ul>
       <li>Produtos no catalogo: <strong>{total}</strong></li>
       <li>Com grade vinculada (<code>custom_label_1</code>): <strong>{matched}</strong></li>
       <li>Imagens geradas nesta execucao: <strong>{generated}</strong></li>
     </ul>
-    <a class="btn" href="./feed_complementar.xml">Abrir feed_complementar.xml</a>
+    <a class="btn" href="./feed_complementar.xml">Abrir feed_complementar.xml</a>{merchant_block}
   </div>
 </body>
 </html>
@@ -367,8 +401,42 @@ def main() -> int:
         encoding="utf-8",
     )
 
+    merchant_url = os.getenv("MERCHANT_XML_URL", "").strip()
+    merchant_total = 0
+    merchant_matched = 0
+    if merchant_url:
+        variants = parse_merchant_variants(fetch_bytes(merchant_url, retries=3, timeout=60))
+        if limit > 0:
+            variants = variants[:limit]
+        merchant_total = len(variants)
+        merchant_records: list[dict[str, str]] = []
+        for var in variants:
+            label = grade_map.get(var["parent_id"], "")
+            if label:
+                merchant_matched += 1
+                merchant_records.append({"id": var["id"], "custom_label_1": label})
+        MERCHANT_FEED_OUT_PATH.write_text(
+            build_feed_xml(
+                merchant_records,
+                updated_iso,
+                title="Andacco - Feed Suplementar Merchant Center (Grade por Variante)",
+            ),
+            encoding="utf-8",
+        )
+        print(
+            f"Merchant XML: {merchant_total} variantes | "
+            f"{merchant_matched} com custom_label_1 -> {MERCHANT_FEED_OUT_PATH.name}"
+        )
+
     INDEX_OUT_PATH.write_text(
-        build_index_html(len(feed_records), matched_count, len(new_items_manifest), updated_iso),
+        build_index_html(
+            len(feed_records),
+            matched_count,
+            len(new_items_manifest),
+            merchant_total,
+            merchant_matched,
+            updated_iso,
+        ),
         encoding="utf-8",
     )
 
