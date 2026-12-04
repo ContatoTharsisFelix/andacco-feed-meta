@@ -2,7 +2,7 @@
 <rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
   <channel>
     <title>Andacco - Feed Suplementar Merchant Center (Grade por Variante)</title>
-    <description>Atualizado em 2026-12-04 06:59:00 UTC</description>
+    <description>Atualizado em 2026-12-04 18:06:30 UTC</description>
     <item><g:id>425-3397</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>425-3399</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>425-3401</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
@@ -195,6 +195,14 @@
     <item><g:id>1263-10113</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1263-10115</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1263-10117</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
+    <item><g:id>1271-10169</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
+    <item><g:id>1271-10171</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
+    <item><g:id>1271-10173</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
+    <item><g:id>1271-10175</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
+    <item><g:id>1271-10177</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
+    <item><g:id>1271-10179</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
+    <item><g:id>1271-10181</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
+    <item><g:id>1271-10183</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1255-10043</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1255-10045</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1255-10047</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
@@ -905,7 +913,6 @@
     <item><g:id>1249-9995</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1249-9997</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1249-9999</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>1249-10001</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1249-10003</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1249-10005</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1249-10007</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
@@ -1220,12 +1227,11 @@
     <item><g:id>505-4045</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>505-4047</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>505-4049</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
-    <item><g:id>507-4055</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>507-4057</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>507-4059</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>507-4061</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>507-4063</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>507-4065</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
+    <item><g:id>507-4055</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
+    <item><g:id>507-4057</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
+    <item><g:id>507-4059</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
+    <item><g:id>507-4061</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
+    <item><g:id>507-4065</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>509-4071</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>509-4073</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>509-4075</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>

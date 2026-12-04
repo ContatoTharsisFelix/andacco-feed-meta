@@ -2,7 +2,7 @@
   "_meta": {
     "config_sig": "0da1cee8",
     "fit_size": 1080,
-    "updated_at": "2026-12-04 06:59:00 UTC"
+    "updated_at": "2026-12-04 18:06:30 UTC"
   },
   "items": {
     "425": {
@@ -204,6 +204,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_feminino_fiori_em_couro_camurca_coral_3905cc_1263_1_cd673de435c2cd8f41ddd3706606c7e7.jpg",
       "fname": "1263.jpg",
       "v": "7a1e5672"
+    },
+    "1271": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_feminino_fiori_em_couro_camurca_desert_3907cd_1271_1_be789d807f8e3cb233ebac9f2e66298c.jpg",
+      "fname": "1271.jpg",
+      "v": "748b0904"
     },
     "1255": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_feminino_fiore_em_couro_camurca_jeans_3905cj_1255_1_3c5cd88a8338a0fac330de8657f2414d.jpg",
@@ -1459,6 +1464,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_alfa_off_white_18170ao_1195_1_a3f8015206046055af19b611d4c43767.jpg",
       "fname": "1195.jpg",
       "v": "4790114f"
+    },
+    "1285": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_alfa_tan_18168at_1285_1_a5b26d342fefd54773ce3ad13489210c.jpg",
+      "fname": "1285.jpg",
+      "v": "9cc29d6c"
     },
     "1221": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_alure_cobre_18150ac_1221_1_71139055feae48ce793b01eac7fba044.jpg",
