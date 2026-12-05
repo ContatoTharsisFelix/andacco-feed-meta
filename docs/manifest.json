@@ -2,7 +2,7 @@
   "_meta": {
     "config_sig": "0da1cee8",
     "fit_size": 1080,
-    "updated_at": "2026-12-04 18:06:30 UTC"
+    "updated_at": "2026-12-05 18:08:20 UTC"
   },
   "items": {
     "425": {
@@ -199,6 +199,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_feminino_fiori_em_couro_camurca_areia_3906ca_1259_1_da18ed2f37b0042630de14c9516114cc.jpg",
       "fname": "1259.jpg",
       "v": "7890b6ee"
+    },
+    "1269": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_feminino_fiori_em_couro_camurca_areia_3907ca_1269_1_b62f6d2f8d7bf3b700f12727768a2bc9.jpg",
+      "fname": "1269.jpg",
+      "v": "edd27e69"
     },
     "1263": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_feminino_fiori_em_couro_camurca_coral_3905cc_1263_1_cd673de435c2cd8f41ddd3706606c7e7.jpg",
