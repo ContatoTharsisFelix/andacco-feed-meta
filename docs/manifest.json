@@ -2,7 +2,7 @@
   "_meta": {
     "config_sig": "0da1cee8",
     "fit_size": 1080,
-    "updated_at": "2026-12-06 17:58:24 UTC"
+    "updated_at": "2026-12-07 22:59:04 UTC"
   },
   "items": {
     "425": {
@@ -1484,6 +1484,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_crush_caramelo_18169cc_1213_1_3106c07afe887e24c75598cd9d163f2a.jpg",
       "fname": "1213.jpg",
       "v": "633852ac"
+    },
+    "1287": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_crush_mango_18171cm_1287_1_71b06c27494b481c0873b5f50cca7f46.jpg",
+      "fname": "1287.jpg",
+      "v": "0fc75a84"
     },
     "1197": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_crush_rust_18170cr_1197_1_fdb6a678d1e00884c0f3a4c21f68d48f.jpg",

@@ -2,7 +2,7 @@
 <rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
   <channel>
     <title>Andacco - Feed Suplementar Merchant Center (Grade por Variante)</title>
-    <description>Atualizado em 2026-12-06 17:58:24 UTC</description>
+    <description>Atualizado em 2026-12-07 22:59:04 UTC</description>
     <item><g:id>425-3397</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>425-3399</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>425-3401</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
@@ -561,7 +561,6 @@
     <item><g:id>771-6163</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>773-6165</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>773-6167</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>773-6169</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>773-6171</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>773-6173</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>773-6175</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
@@ -972,7 +971,6 @@
     <item><g:id>427-3425</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>429-3429</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>429-3431</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>429-3433</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>429-3435</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>429-3437</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>429-3439</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
@@ -1132,13 +1130,12 @@
     <item><g:id>1061-8479</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1061-8481</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
     <item><g:id>1061-8483</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>1241-9929</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>1241-9933</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>1241-9935</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>1241-9937</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>1241-9939</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>1241-9941</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
-    <item><g:id>1241-9943</g:id><g:custom_label_1>grade completa</g:custom_label_1></item>
+    <item><g:id>1241-9929</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
+    <item><g:id>1241-9933</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
+    <item><g:id>1241-9935</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
+    <item><g:id>1241-9937</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
+    <item><g:id>1241-9941</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
+    <item><g:id>1241-9943</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>473-3781</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>473-3785</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>473-3791</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
@@ -1669,7 +1666,6 @@
     <item><g:id>919-7343</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>921-7349</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>921-7353</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
-    <item><g:id>921-7355</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>921-7357</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>921-7359</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
     <item><g:id>921-7363</g:id><g:custom_label_1>grade furada</g:custom_label_1></item>
