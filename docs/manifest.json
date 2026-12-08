@@ -2,7 +2,7 @@
   "_meta": {
     "config_sig": "0da1cee8",
     "fit_size": 1080,
-    "updated_at": "2026-12-07 22:59:04 UTC"
+    "updated_at": "2026-12-08 21:26:53 UTC"
   },
   "items": {
     "425": {
@@ -1170,11 +1170,6 @@
       "fname": "547.jpg",
       "v": "9b916a29"
     },
-    "549": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_rivva_em_couro_alure_coral_17138ac_549_1_8386efbe357d84d2b448e2a072c0fd68.jpg",
-      "fname": "549.jpg",
-      "v": "0ae97cb4"
-    },
     "671": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_rivva_em_couro_alure_lago_17131al_671_1_c0614e70075743a94693c22be01a9321.jpg",
       "fname": "671.jpg",
@@ -1464,6 +1459,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_alfa_off_white_18170ao_1195_1_a3f8015206046055af19b611d4c43767.jpg",
       "fname": "1195.jpg",
       "v": "4790114f"
+    },
+    "1283": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_alfa_pistache_18168ap_1283_1_512f53a59ad18d2b1c13d5460b188363.jpg",
+      "fname": "1283.jpg",
+      "v": "f4531a28"
     },
     "1285": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_alfa_tan_18168at_1285_1_a5b26d342fefd54773ce3ad13489210c.jpg",
