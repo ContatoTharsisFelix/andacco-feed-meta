@@ -2,7 +2,7 @@
   "_meta": {
     "config_sig": "0da1cee8",
     "fit_size": 1080,
-    "updated_at": "2026-12-10 00:11:24 UTC"
+    "updated_at": "2026-12-12 02:35:09 UTC"
   },
   "items": {
     "425": {
@@ -915,6 +915,11 @@
       "fname": "443.jpg",
       "v": "34ddad1d"
     },
+    "1075": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_caramelo_14297cc_1075_1_4edc5d3fee5a768f25a6b6ba0ca80abd.jpg",
+      "fname": "1075.jpg",
+      "v": "6e130cd5"
+    },
     "1063": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_caramelo_14300cc_1063_1_c87125883f84fbf1b2830cddb8a98cd1.jpg",
       "fname": "1063.jpg",
@@ -1225,6 +1230,16 @@
       "fname": "567.jpg",
       "v": "1d33674f"
     },
+    "1321": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_sara_em_couro_crush_rust_11120cr_1321_1_2da9661f40fb5d08e2d97e134baec23c.jpg",
+      "fname": "1321.jpg",
+      "v": "7b2c5b15"
+    },
+    "1323": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_sara_em_couro_glaze_rosado_11120gr_1323_1_471efdc0be1058f22e7976932041b09a.jpg",
+      "fname": "1323.jpg",
+      "v": "79de3777"
+    },
     "569": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_sara_em_couro_metalic_ouro_11114mo_569_1_d4a8144f348036ede22ab8ab6aceb13f.jpg",
       "fname": "569.jpg",
@@ -1335,10 +1350,20 @@
       "fname": "981.jpg",
       "v": "bd83ff73"
     },
+    "1305": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_camurca_cereja_12426cc_1305_1_238b5e7c4ccc742c94cb76c858247608.jpg",
+      "fname": "1305.jpg",
+      "v": "4daabe0d"
+    },
     "983": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_caramelo_12380cca_983_1_2704b234d312399a5cf95f8e17530d02.jpg",
       "fname": "983.jpg",
       "v": "6a080a1e"
+    },
+    "1297": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_caramelo_12427cc_1297_1_8c5dd8e8145f363011057ca0aebebd38.jpg",
+      "fname": "1297.jpg",
+      "v": "9f652491"
     },
     "987": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_dark_blue_12408cd_987_1_16ffb559b896c8709613dbf1aa93f563.jpg",
@@ -1346,9 +1371,9 @@
       "v": "9e6ca7fe"
     },
     "991": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_mist_12395cm_991_1_66d2efcb93b66a52e5a588671cd3b0bb.jpg",
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_mist_12395cm_991_1_72211636926c2e86694b9f6ba0475bc5.jpg",
       "fname": "991.jpg",
-      "v": "9c2dcd15"
+      "v": "2993ec3f"
     },
     "993": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_mist_12397cm_993_1_a5e8ba478d11dda8e6bf50940fb0c3a4.jpg",
@@ -1405,6 +1430,16 @@
       "fname": "1007.jpg",
       "v": "29f826ea"
     },
+    "1311": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_rust_12424cr_1311_1_d3e35e4778b2bcb8ea60cf73b2947eb0.jpg",
+      "fname": "1311.jpg",
+      "v": "44466974"
+    },
+    "1009": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_sepia_12394cs_1009_1_c34ce5fdd6140b3899776e9b9ba4e77b.jpg",
+      "fname": "1009.jpg",
+      "v": "90a117fc"
+    },
     "1013": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_tapioca_12374cta_1013_1_30e778385ffb053eb7c8e2fffc4f2508.jpg",
       "fname": "1013.jpg",
@@ -1424,6 +1459,16 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_tapioca_12414ct_1019_1_47ecaedaa2251d0ee66951e64c677b8b.jpg",
       "fname": "1019.jpg",
       "v": "904defe1"
+    },
+    "1299": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_tapioca_12423ct_1299_1_448ef1067d2cdfa5e9d630c9ee17c2e1.jpg",
+      "fname": "1299.jpg",
+      "v": "bc1fb448"
+    },
+    "1315": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_metalic_ouro_12422mo_1315_1_ccef976ee3e4fd3e0ca7e91128441475.jpg",
+      "fname": "1315.jpg",
+      "v": "7d0c3b1b"
     },
     "961": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_solare_preto_1219sp_961_1_a7a9c6d2b128a638921b31bb0b010dc9.jpg",
