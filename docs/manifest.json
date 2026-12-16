@@ -2,7 +2,7 @@
   "_meta": {
     "config_sig": "0da1cee8",
     "fit_size": 1080,
-    "updated_at": "2026-12-16 04:24:20 UTC"
+    "updated_at": "2026-12-16 19:30:20 UTC"
   },
   "items": {
     "425": {
@@ -1280,6 +1280,11 @@
       "fname": "483.jpg",
       "v": "104719be"
     },
+    "1317": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_alfa_pistache_12422ap_1317_1_69a1563bfd66cc1c91d4233deeed640d.jpg",
+      "fname": "1317.jpg",
+      "v": "2053a320"
+    },
     "959": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_alfa_rubi_1219ar_959_1_ca28af457500906e19b865108d4a10aa.jpg",
       "fname": "959.jpg",
@@ -1489,6 +1494,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_tapioca_12423ct_1299_1_448ef1067d2cdfa5e9d630c9ee17c2e1.jpg",
       "fname": "1299.jpg",
       "v": "bc1fb448"
+    },
+    "1319": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_vime_12418cv_1319_1_e76b2e22d60524f89d50131c673b216d.jpg",
+      "fname": "1319.jpg",
+      "v": "d2d03467"
     },
     "1315": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_metalic_ouro_12422mo_1315_1_ccef976ee3e4fd3e0ca7e91128441475.jpg",
@@ -1889,6 +1899,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/tenis_aura_em_couro_camurca_musgo_6806cm_1189_1_84a582b254e163d5bd4e68e264bbb1bd.jpg",
       "fname": "1189.jpg",
       "v": "3ebd0aa3"
+    },
+    "1327": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/tenis_feminino_electra_em_couro_tela_marrom_6802tk_1327_1_5c33572745b11622dda5d9da994e45c5.jpeg",
+      "fname": "1327.jpg",
+      "v": "0451e10c"
     },
     "837": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/tenis_lis_em_couro_alfa_cafe_6715ac_837_1_c11b03c8e3db62e3ef1fd98b3ff02141.jpg",
