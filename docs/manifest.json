@@ -2,7 +2,7 @@
   "_meta": {
     "config_sig": "0da1cee8",
     "fit_size": 1080,
-    "updated_at": "2026-12-14 01:05:07 UTC"
+    "updated_at": "2026-12-16 04:24:20 UTC"
   },
   "items": {
     "425": {
@@ -244,6 +244,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_feminino_fiori_em_couro_camurca_seda_3908cs_1265_1_04ec53e5048bb8c38412bec62171a117.jpg",
       "fname": "1265.jpg",
       "v": "b725afc9"
+    },
+    "653": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_feminino_julia_em_couro_alfa_conhaque_47011ac_653_1_7aef3006b4bde311a417cfba1848b6f5.jpg",
+      "fname": "653.jpg",
+      "v": "eaddebb2"
     },
     "657": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_feminino_julia_em_couro_alfa_lua_47019al_657_1_7f183c8caf11d42dc80810bc43306fc8.jpg",
@@ -1065,6 +1070,11 @@
       "fname": "633.jpg",
       "v": "1645237b"
     },
+    "635": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_masculina_mali_em_couro_vertigo_tan_7320vta_635_1_f79ebcd299360d16d1e6418468396a77.jpg",
+      "fname": "635.jpg",
+      "v": "ddb6535f"
+    },
     "637": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_masculina_mali_em_couro_vertigo_tan_7321vta_637_1_a280901d8bf24d7ee910f8cc42fb377b.jpg",
       "fname": "637.jpg",
@@ -1135,9 +1145,9 @@
       "fname": "527.jpg",
       "v": "70f6df61"
     },
-    "1275": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_masculina_soul_em_couro_vertigo_preto_8865vp_1275_1_febc168287c50d14f15edd851b54a161.jpg",
-      "fname": "1275.jpg",
+    "1325": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_masculina_soul_em_couro_vertigo_preto_8865vp_1325_1_febc168287c50d14f15edd851b54a161.jpg",
+      "fname": "1325.jpg",
       "v": "4ac778af"
     },
     "529": {
@@ -1244,11 +1254,6 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_sara_em_couro_metalic_ouro_11114mo_569_1_d4a8144f348036ede22ab8ab6aceb13f.jpg",
       "fname": "569.jpg",
       "v": "b144f26f"
-    },
-    "957": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_tira_branco_cristal_18157tb_957_1_f63be5fac660f5b99fab5b024b9b5d8d.jpg",
-      "fname": "957.jpg",
-      "v": "e0c13643"
     },
     "945": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_tira_camurca_18154tc_945_1_d843eb721ebba1c8a15f6d973ba357cf.jpg",
@@ -1360,6 +1365,11 @@
       "fname": "983.jpg",
       "v": "6a080a1e"
     },
+    "1301": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_caramelo_12418cc_1301_1_612488d42a1bf40e7ce43606fa0463fc.jpg",
+      "fname": "1301.jpg",
+      "v": "33811a1b"
+    },
     "1297": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_caramelo_12427cc_1297_1_8c5dd8e8145f363011057ca0aebebd38.jpg",
       "fname": "1297.jpg",
@@ -1370,6 +1380,16 @@
       "fname": "987.jpg",
       "v": "9e6ca7fe"
     },
+    "1303": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_laranja_12428cl_1303_1_b1159bf8f2323c918d2641307a0f4658.jpg",
+      "fname": "1303.jpg",
+      "v": "387fd57d"
+    },
+    "1313": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_mango_12423cm_1313_1_6dcc57d069695256eec0b342239cfd4f.jpg",
+      "fname": "1313.jpg",
+      "v": "146b9971"
+    },
     "991": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_mist_12395cm_991_1_72211636926c2e86694b9f6ba0475bc5.jpg",
       "fname": "991.jpg",
@@ -1379,6 +1399,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_mist_12397cm_993_1_a5e8ba478d11dda8e6bf50940fb0c3a4.jpg",
       "fname": "993.jpg",
       "v": "3710f826"
+    },
+    "1309": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_rose_12424cro_1309_1_52200a7dbb23101be925e8f351bcfe5b.jpg",
+      "fname": "1309.jpg",
+      "v": "cf71f7bc"
     },
     "345": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_rust_1219crr_345_1_75109d8ee07e9bf784dd7e11979a34de.jpg",
@@ -1520,11 +1545,6 @@
       "fname": "1221.jpg",
       "v": "ef6b04b8"
     },
-    "1219": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_crush_caramelo_18150cc_1219_1_613504fa930d65d9e2eae5305fce7425.jpg",
-      "fname": "1219.jpg",
-      "v": "1860185b"
-    },
     "1213": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_em_couro_crush_caramelo_18169cc_1213_1_3106c07afe887e24c75598cd9d163f2a.jpg",
       "fname": "1213.jpg",
@@ -1619,11 +1639,6 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_salto_clarita_em_couro_alfa_preto_16135ap_1089_1_33b3c57d534487bd962e2d0cd1fc4c87.jpg",
       "fname": "1089.jpg",
       "v": "03524904"
-    },
-    "1115": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_salto_clarita_em_couro_alfa_rubi_16128ar_1115_1_c3cce42310880e63eee4395bd36a145e.jpg",
-      "fname": "1115.jpg",
-      "v": "4300c546"
     },
     "1123": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_salto_clarita_em_couro_alfa_tan_16139at_1123_1_6ce1b24fbb10a610f5fef0c63be96fbc.jpg",
