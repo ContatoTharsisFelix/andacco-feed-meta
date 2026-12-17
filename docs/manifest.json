@@ -2,7 +2,7 @@
   "_meta": {
     "config_sig": "0da1cee8",
     "fit_size": 1080,
-    "updated_at": "2026-12-16 19:30:20 UTC"
+    "updated_at": "2026-12-17 15:52:28 UTC"
   },
   "items": {
     "425": {
@@ -920,11 +920,6 @@
       "fname": "443.jpg",
       "v": "34ddad1d"
     },
-    "1075": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_caramelo_14297cc_1075_1_4edc5d3fee5a768f25a6b6ba0ca80abd.jpg",
-      "fname": "1075.jpg",
-      "v": "6e130cd5"
-    },
     "1063": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_caramelo_14300cc_1063_1_c87125883f84fbf1b2830cddb8a98cd1.jpg",
       "fname": "1063.jpg",
@@ -1254,6 +1249,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_sara_em_couro_metalic_ouro_11114mo_569_1_d4a8144f348036ede22ab8ab6aceb13f.jpg",
       "fname": "569.jpg",
       "v": "b144f26f"
+    },
+    "1329": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_sara_em_couro_metalic_ouro_11123mo_1329_1_fb0b5465a919f0bd2c874d4bcd114ebb.jpg",
+      "fname": "1329.jpg",
+      "v": "292d964d"
     },
     "945": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_tira_camurca_18154tc_945_1_d843eb721ebba1c8a15f6d973ba357cf.jpg",
