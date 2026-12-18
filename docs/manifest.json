@@ -2,7 +2,7 @@
   "_meta": {
     "config_sig": "0da1cee8",
     "fit_size": 1080,
-    "updated_at": "2026-12-17 15:52:28 UTC"
+    "updated_at": "2026-12-18 15:49:53 UTC"
   },
   "items": {
     "425": {
@@ -950,11 +950,6 @@
       "fname": "669.jpg",
       "v": "d07a7a8e"
     },
-    "455": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_mist_14297cm_455_1_ca9138a5890bb5ffbb360cb2c8572f6c.jpg",
-      "fname": "455.jpg",
-      "v": "7c8dfccb"
-    },
     "1239": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_rose_14310cro_1239_1_d84f5c074dbc386ef3be61e9ff62d290.jpg",
       "fname": "1239.jpg",
@@ -1044,6 +1039,16 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_metalic_ouro_14315mo_1231_1_5289315293ca6276ab6bd2e3f724c907.jpg",
       "fname": "1231.jpg",
       "v": "9d3f8e52"
+    },
+    "1331": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_nativa_cereja_14260nc_1331_1_337d6d7af00e80917eaed11ca25bcc5d.jpg",
+      "fname": "1331.jpg",
+      "v": "2bbbdfe5"
+    },
+    "1333": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_nativa_militar_14260nm_1333_1_907d57c5a7180323c86296f21857ef16.jpg",
+      "fname": "1333.jpg",
+      "v": "2b61afb3"
     },
     "627": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_masculina_mali_em_couro_vertigo_marinho_7323vm_627_1_2f1d2024a1f44d299434f310dbf537b1.jpg",
@@ -1235,11 +1240,6 @@
       "fname": "567.jpg",
       "v": "1d33674f"
     },
-    "1321": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_sara_em_couro_crush_rust_11120cr_1321_1_2da9661f40fb5d08e2d97e134baec23c.jpg",
-      "fname": "1321.jpg",
-      "v": "7b2c5b15"
-    },
     "1323": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_sara_em_couro_glaze_rosado_11120gr_1323_1_471efdc0be1058f22e7976932041b09a.jpg",
       "fname": "1323.jpg",
@@ -1249,11 +1249,6 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_sara_em_couro_metalic_ouro_11114mo_569_1_d4a8144f348036ede22ab8ab6aceb13f.jpg",
       "fname": "569.jpg",
       "v": "b144f26f"
-    },
-    "1329": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_papete_sara_em_couro_metalic_ouro_11123mo_1329_1_fb0b5465a919f0bd2c874d4bcd114ebb.jpg",
-      "fname": "1329.jpg",
-      "v": "292d964d"
     },
     "945": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_lisboa_tira_camurca_18154tc_945_1_d843eb721ebba1c8a15f6d973ba357cf.jpg",
