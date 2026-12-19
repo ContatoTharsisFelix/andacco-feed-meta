@@ -2,7 +2,7 @@
   "_meta": {
     "config_sig": "0da1cee8",
     "fit_size": 1080,
-    "updated_at": "2026-12-18 15:49:53 UTC"
+    "updated_at": "2026-12-19 15:02:59 UTC"
   },
   "items": {
     "425": {
@@ -635,6 +635,11 @@
       "fname": "1159.jpg",
       "v": "8e8a09f9"
     },
+    "1335": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_masculino_em_couro_vertigo_mocca_9622vm_1335_1_5227acd6e88bd5ba33d90e7f78f70c45.jpg",
+      "fname": "1335.jpg",
+      "v": "2739dcd0"
+    },
     "649": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/mocassim_masculino_falcon_em_couro_alfa_sepia_9914as_649_1_de15c866c4c38bb17e39f77e73c10eac.jpg",
       "fname": "649.jpg",
@@ -910,11 +915,6 @@
       "fname": "1073.jpg",
       "v": "57ac1d6d"
     },
-    "441": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_caramelo_14292cc_441_1_785aa525f59629eaed34b7df4b1f213a.jpg",
-      "fname": "441.jpg",
-      "v": "0f68d243"
-    },
     "443": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_caramelo_14296cc_443_1_79f95e3083cda83c6d078df1e9c8cef0.jpg",
       "fname": "443.jpg",
@@ -949,6 +949,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_mist_14277cm_669_1_f1ef8f520e3a527b0780928a9e758b72.jpg",
       "fname": "669.jpg",
       "v": "d07a7a8e"
+    },
+    "455": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_mist_14297cm_455_1_ca9138a5890bb5ffbb360cb2c8572f6c.jpg",
+      "fname": "455.jpg",
+      "v": "7c8dfccb"
     },
     "1239": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_flatform_goa_em_couro_crush_rose_14310cro_1239_1_d84f5c074dbc386ef3be61e9ff62d290.jpg",
@@ -1276,9 +1281,9 @@
       "v": "104719be"
     },
     "1317": {
-      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_alfa_pistache_12422ap_1317_1_69a1563bfd66cc1c91d4233deeed640d.jpg",
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_alfa_pistache_12422ap_1317_1_ad136bd03dfdd40d8f20cda46fc96066.jpg",
       "fname": "1317.jpg",
-      "v": "2053a320"
+      "v": "e4be49ff"
     },
     "959": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_alfa_rubi_1219ar_959_1_ca28af457500906e19b865108d4a10aa.jpg",
@@ -1359,6 +1364,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_camurca_cereja_12426cc_1305_1_238b5e7c4ccc742c94cb76c858247608.jpg",
       "fname": "1305.jpg",
       "v": "4daabe0d"
+    },
+    "1307": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_camurca_desert_12426cd_1307_1_e9f5945b1bfb1275e1263f7ca5d4f52c.jpg",
+      "fname": "1307.jpg",
+      "v": "9ee83fea"
     },
     "983": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_rasteira_jade_em_couro_crush_caramelo_12380cca_983_1_2704b234d312399a5cf95f8e17530d02.jpg",
@@ -1644,6 +1654,11 @@
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_salto_clarita_em_couro_alfa_preto_16135ap_1089_1_33b3c57d534487bd962e2d0cd1fc4c87.jpg",
       "fname": "1089.jpg",
       "v": "03524904"
+    },
+    "1115": {
+      "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_salto_clarita_em_couro_alfa_rubi_16128ar_1115_1_c3cce42310880e63eee4395bd36a145e.jpg",
+      "fname": "1115.jpg",
+      "v": "4300c546"
     },
     "1123": {
       "src_url": "https://images.tcdn.com.br/img/img_prod/1528773/sandalia_salto_clarita_em_couro_alfa_tan_16139at_1123_1_6ce1b24fbb10a610f5fef0c63be96fbc.jpg",
