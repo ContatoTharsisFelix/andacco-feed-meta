@@ -39,7 +39,7 @@ FIT_SIZE = int(os.getenv("FIT_SIZE") or "1080")
 JPEG_QUALITY = int(os.getenv("JPEG_QUALITY") or "90")
 MAX_WORKERS = int(os.getenv("MAX_WORKERS") or "8")
 USER_AGENTS = (
-    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (compatible; AndaccoFeedBot/1.0)",
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
 )
@@ -53,9 +53,7 @@ def fetch_bytes(url: str, retries: int = 4, timeout: int = 30) -> bytes:
         ua = USER_AGENTS[(attempt - 1) % len(USER_AGENTS)]
         headers = {
             "User-Agent": ua,
-            "Accept": "application/xml,text/xml,image/*,*/*;q=0.8",
-            "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
-            "Cache-Control": "no-cache",
+            "Accept": "*/*",
         }
         try:
             req = urllib.request.Request(url, headers=headers)
@@ -64,7 +62,7 @@ def fetch_bytes(url: str, retries: int = 4, timeout: int = 30) -> bytes:
         except Exception as err:  # noqa: BLE001
             last_err = err
             if attempt < retries:
-                time.sleep(2.0 * attempt)
+                time.sleep(2.5 * attempt)
     raise RuntimeError(f"Falha ao baixar {safe_url}: {last_err}")
 
 
