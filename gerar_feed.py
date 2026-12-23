@@ -38,21 +38,34 @@ CANVAS_SIZE = 1080
 FIT_SIZE = int(os.getenv("FIT_SIZE") or "1080")
 JPEG_QUALITY = int(os.getenv("JPEG_QUALITY") or "90")
 MAX_WORKERS = int(os.getenv("MAX_WORKERS") or "8")
-USER_AGENT = "Mozilla/5.0 (compatible; AndaccoFeedBot/1.0)"
+USER_AGENTS = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
+)
 
 
-def fetch_bytes(url: str, retries: int = 3, timeout: int = 30) -> bytes:
+def fetch_bytes(url: str, retries: int = 4, timeout: int = 30) -> bytes:
+    """Baixa bytes com rotacao de User-Agent/headers para evitar bloqueios 403 pontuais."""
     last_err: Exception | None = None
+    safe_url = url.split("?", 1)[0]
     for attempt in range(1, retries + 1):
+        ua = USER_AGENTS[(attempt - 1) % len(USER_AGENTS)]
+        headers = {
+            "User-Agent": ua,
+            "Accept": "application/xml,text/xml,image/*,*/*;q=0.8",
+            "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+            "Cache-Control": "no-cache",
+        }
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read()
         except Exception as err:  # noqa: BLE001
             last_err = err
             if attempt < retries:
-                time.sleep(1.5 * attempt)
-    raise RuntimeError(f"Falha ao baixar {url}: {last_err}")
+                time.sleep(2.0 * attempt)
+    raise RuntimeError(f"Falha ao baixar {safe_url}: {last_err}")
 
 
 def sha256_short(data: bytes, length: int = 8) -> str:
